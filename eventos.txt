@@ -1,0 +1,2 @@
+[Archivo] Sistema finalizado.
+[Archivo] Usuario [ANALISTA] cerró sesión.
